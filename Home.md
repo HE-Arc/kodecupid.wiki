@@ -13,7 +13,7 @@ Welcome to the kodecupid wiki!
 # Conception
 
 - [Maquettes](wiki/Maquette)
-- [DB](wiki/db)
+- [Database](wiki/Database)
 - [Diagrammes de séquences](wiki/Diagrammes-de-séquences)
 
 # Documentation
