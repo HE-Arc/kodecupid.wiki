@@ -18,8 +18,9 @@ Ces tags aident à déterminer les compatibilités potentielles en mettant en av
 
 - [Tinder](https://tinder.com/)
 - [Bumble](https://bumble.com/)
+- [OkCupid](https://www.okcupid.com/)
 
 # Technologies utilisées
 
 - Django (Python)
-- VueJs (Javscript)
+- VueJs (Javscript) & Vuetify
