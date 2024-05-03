@@ -17,5 +17,6 @@ Welcome to the kodecupid wiki!
 - [Diagrammes de séquences](wiki/Diagrammes-de-séquences)
 
 # Documentation
+- [Présentation](wiki/Présentation)
 
 
